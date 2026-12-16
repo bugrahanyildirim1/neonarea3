@@ -58,7 +58,7 @@ Ana menüde açıkça sunulur:
 - Özellik başına ayrı branch, her değişiklik Pull Request ile `main`'e girer; `main`'e doğrudan commit yok ([CONTRIBUTING.md](CONTRIBUTING.md)).
 - Her özelliğin EditMode testleri `Assets/Tests` altındadır; GitHub Actions CI (`.github/workflows/ci.yml`) her PR'da çalışır.
 
-## Ekip (kendi bilgilerinizle değiştirin)
+
 Buğrahan Yıldırım https://github.com/bugrahanyildirim1
 
 ## Kurulum

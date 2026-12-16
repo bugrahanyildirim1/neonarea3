@@ -9,7 +9,8 @@
 ![Oyun içi görsel 1] <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/12d15ac3-2143-4720-ad38-4ebd0740683a" />
 
 
-![Oyun içi görsel 2] <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/5d39e4de-f0d4-4da4-b9e9-29e6136d664f" />
+![Oyun içi görsel 2]<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/4f0843a3-516b-4d7b-b7ce-55b12c737faf" />
+
 
 
 ## Hikâye
